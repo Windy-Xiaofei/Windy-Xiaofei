@@ -46,10 +46,12 @@
 
 ## GitHub 统计
 
+代码仓库统一托管于 [WindyStudio 组织](https://github.com/Windy-Studio-Dev)，语言统计取自组织：
+
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=Windy-Xiaofei&show_icons=true&theme=transparent&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Windy-Xiaofei&layout=compact&theme=transparent&hide_border=true)
+![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Windy-Xiaofei&theme=transparent)
+![Top Langs](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Windy-Studio-Dev&theme=transparent)
 
 </div>
 
