@@ -21,7 +21,8 @@ Founder of [WindyStudio](https://github.com/Windy-Studio-Dev) · From China
 A developer who loves code and tinkering, focused on the Android ecosystem and open source.
 
 - Building an open-source Android emulator: [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid)
-- Tinkering with AOSP and mainline ports for old devices ([GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) etc.)
+- Tinkering with AOSP and mainline ports for old devices ([WindyDroid](https://github.com/Windy-Studio-Dev/WindyDroid), [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) etc.)
+- Training my own TTS speech synthesis model ([xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts))
 - Writing game mods occasionally ([ShittimCraft](https://github.com/Windy-Studio-Dev/ShittimCraft))
 - Documenting everything on [WindyWebsite](https://windybbs.dpdns.org)
 
@@ -30,7 +31,8 @@ A developer who loves code and tinkering, focused on the Android ecosystem and o
 | Project | Description |
 |:--------|:------------|
 | [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid) | Open-source Android emulator (Rust / QEMU / Tauri) |
-| [WindyAOSP](https://github.com/Windy-Studio-Dev/WindyAOSP) | Experimental AOSP Android system |
+| [WindyDroid](https://github.com/Windy-Studio-Dev/WindyDroid) | Experimental AOSP Android system (formerly WindyAOSP) |
+| [xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts) | Xiaofei's TTS speech synthesis model (WIP) |
 | [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) | Run LineageOS on GIONEE phones |
 | [ShittimCraft](https://github.com/Windy-Studio-Dev/ShittimCraft) | Unity / BepInEx game mods |
 | [WindyWebsite](https://github.com/Windy-Studio-Dev/WindyWebsite) | Studio website (Astro + Markdown) |
