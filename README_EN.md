@@ -22,7 +22,7 @@ A developer who loves code and tinkering, focused on the Android ecosystem and o
 
 - Building an open-source Android emulator: [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid)
 - Tinkering with AOSP and mainline ports for old devices ([WindyDroid](https://github.com/Windy-Studio-Dev/WindyDroid), [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) etc.)
-- Training my own TTS speech synthesis model ([xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts))
+- Training my own TTS voices ([xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts), GPT-SoVITS + RVC bilingual Girl/Boy voices)
 - Writing game mods occasionally ([ShittimCraft](https://github.com/Windy-Studio-Dev/ShittimCraft))
 - Documenting everything on [WindyWebsite](https://windybbs.dpdns.org)
 
@@ -32,7 +32,7 @@ A developer who loves code and tinkering, focused on the Android ecosystem and o
 |:--------|:------------|
 | [EasyDroid](https://github.com/Windy-Studio-Dev/EasyDroid) | Open-source Android emulator (Rust / QEMU / Tauri) |
 | [WindyDroid](https://github.com/Windy-Studio-Dev/WindyDroid) | Experimental AOSP Android system (formerly WindyAOSP) |
-| [xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts) | Xiaofei's TTS speech synthesis model (WIP) |
+| [xiaofei-tts](https://github.com/Windy-Studio-Dev/xiaofei-tts) | GPT-SoVITS + RVC bilingual voice training (Girl / Boy) |
 | [GIONEE-Phoenix](https://github.com/Windy-Studio-Dev/GIONEE-Phoenix) | Run LineageOS on GIONEE phones |
 | [ShittimCraft](https://github.com/Windy-Studio-Dev/ShittimCraft) | Unity / BepInEx game mods |
 | [WindyWebsite](https://github.com/Windy-Studio-Dev/WindyWebsite) | Studio website (Astro + Markdown) |
